@@ -12,6 +12,14 @@ test('preset maps colors to CSS variables (single source stays tokens.css)', () 
   assert.equal(c.yolk['tint-text'], 'var(--yolk-tint-text)');
 });
 
+test('preset exposes semantic status colors mapped to variables', () => {
+  const c = preset.theme.extend.colors;
+  assert.equal(c.ok.DEFAULT, 'var(--ok)');
+  assert.equal(c.bad.bg, 'var(--bad-bg)');
+  assert.equal(c.warn.DEFAULT, 'var(--warn)');
+  assert.equal(c.neutral.border, 'var(--neutral-border)');
+});
+
 test('preset exposes the three workhorse font families as variables', () => {
   const f = preset.theme.extend.fontFamily;
   assert.equal(f.serif, 'var(--serif)');

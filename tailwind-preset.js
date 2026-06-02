@@ -40,6 +40,11 @@ export default {
           line: "var(--term-line)",
           text: "var(--term-text)",
         },
+        // Semantic status (pass/fail/na/needs-investigation)
+        ok: { DEFAULT: "var(--ok)", bg: "var(--ok-bg)", border: "var(--ok-border)" },
+        bad: { DEFAULT: "var(--bad)", bg: "var(--bad-bg)", border: "var(--bad-border)" },
+        warn: { DEFAULT: "var(--warn)", bg: "var(--warn-bg)", border: "var(--warn-border)" },
+        neutral: { DEFAULT: "var(--neutral)", bg: "var(--neutral-bg)", border: "var(--neutral-border)" },
       },
       fontFamily: {
         serif: "var(--serif)",
