@@ -19,13 +19,13 @@
   --matcha:       #6E8B57; /* brand green: rules, dots, accents */
   --matcha-deep:  #4E6B3A; /* eyebrows, links, hover text */
   --matcha-tint:  #EDF1E5; /* chip / tag / soft callout fields */
-  /* border used on matcha-tint fields: #DBE3CF */
+  --matcha-tint-border: #DBE3CF; /* border on matcha-tint fields */
 
   /* ---- Yolk (single accent — use sparingly) ---- */
   --yolk:         #E8B23C; /* underlines, active states, washes */
   --yolk-deep:    #8E6416; /* "Why" labels, accent text — WCAG AA 4.5:1 on oat/paper/yolk-tint */
   --yolk-tint:    #FBEDC6; /* "Why this matters" callout field */
-  /* text on yolk-tint: #6A5320 */
+  --yolk-tint-text: #6A5320; /* text on yolk-tint — AA 6.3:1 */
 
   /* ---- Terminal (dark surface, used by the git-log motif) ---- */
   --term-bg:      #26241D;
