@@ -1,0 +1,8 @@
+name: Bug report
+description: A token, the preset, the guardrail, or the style guide is wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: Expected vs actual }
+    validations: { required: true }

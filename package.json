@@ -1,0 +1,23 @@
+{
+  "name": "matcha-oat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Matcha Oat — shared design-token source for patriciagoh.com projects: CSS custom properties + a Tailwind preset, WCAG 2.2 AA. Distributed via GitHub (no npm registry).",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./fonts.css": "./fonts.css",
+    "./tailwind-preset": "./tailwind-preset.js"
+  },
+  "files": ["tokens.css", "fonts.css", "tailwind-preset.js", "styles.css", "guide.css", "home.css", "assets", "scripts"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "tailwindcss": ">=3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "tailwindcss": { "optional": true }
+  }
+}
