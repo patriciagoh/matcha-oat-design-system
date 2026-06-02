@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>patriciagoh.com — Design System</title>
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="home.css" />
+<link rel="stylesheet" href="guide.css" />
+<style>html,body{margin:0;background:#FAF7EF;}</style>
+</head>
+<body>
+<div class="gs">
+
+  <!-- ============ MASTHEAD ============ -->
+  <header class="gs-top">
+    <div class="gs-wrap">
+      <div class="gs-kicker">Design System</div>
+      <h1 class="gs-h1">The <em>Matcha&nbsp;Oat</em> system</h1>
+      <p class="gs-lede">The tokens, type, and components behind <b>patriciagoh.com</b> — a warm, editorial portfolio voice built on oat paper, matcha greens, and an egg-yolk accent. Serif headlines, a grotesk workhorse, and a monospace for anything that smells like code.</p>
+      <div class="gs-tags">
+        <span class="gs-tag">Newsreader · serif</span>
+        <span class="gs-tag">Hanken Grotesk · sans</span>
+        <span class="gs-tag">Space Mono · mono</span>
+        <span class="gs-tag">Sacramento · script</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ 01 · BRAND ============ -->
+  <section class="gs-sec">
+    <div class="gs-wrap">
+      <div class="gs-sechead">
+        <span class="gs-secnum">01</span>
+        <h2 class="gs-sectitle">Brand marks</h2>
+        <p class="gs-secnote">A bilingual wordmark, a hand-drawn zigzag, a rotating maker's badge and a strip of washi tape — the human touches that keep the system from feeling corporate.</p>
+      </div>
+
+      <div class="gs-twoup">
+        <div>
+          <div class="gs-demo on-paper">
+            <a class="brand" href="#" onclick="return false">
+              <span class="brand-row">
+                <span class="brand-name">Patricia</span>
+                <span class="brand-dot">·</span>
+                <span class="brand-cjk">梧舒灵</span>
+              </span>
+              <svg class="zig" width="58" height="9" viewBox="0 0 58 9" fill="none">
+                <path d="M1 5 L6 1.5 L11 6.5 L16 1.5 L21 6.5 L26 1.5 L31 6.5 L36 1.5 L41 6.5 L46 1.5 L51 6.5 L56 2" stroke="#6E8B57" strokeWidth="2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+          <p class="gs-caption"><b>Wordmark.</b> Uppercase tracked name + matcha middot + CJK name, underscored by the zigzag. <span class="tok">--matcha #6E8B57</span></p>
+        </div>
+
+        <div>
+          <div class="gs-demo on-paper" style="display:flex;align-items:center;justify-content:center;gap:46px;min-height:172px;">
+            <div class="badge" style="position:relative;right:auto;bottom:auto;">
+              <svg class="ring" viewBox="0 0 100 100" width="104" height="104">
+                <defs><path id="badgeCircle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" /></defs>
+                <text font-size="9" letter-spacing="1.9" fill="#4C483E" font-weight="600" style="font-family:var(--sans)">
+                  <textPath href="#badgeCircle" startOffset="0">BY PATRICIA GOH · MADE IN VANCOUVER · </textPath>
+                </text>
+              </svg>
+              <span class="star">✶</span>
+            </div>
+            <span style="position:relative;display:inline-block;width:120px;height:24px;background:rgba(232,178,60,0.42);border:1px solid rgba(194,137,30,0.3);transform:rotate(-1.5deg);"></span>
+          </div>
+          <p class="gs-caption"><b>Maker's badge</b> (spins 18s) &amp; <b>washi tape</b> overlay. Yolk at 42% alpha, rusty star <span class="tok">#C0533A</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 · COLOR ============ -->
+  <section class="gs-sec">
+    <div class="gs-wrap">
+      <div class="gs-sechead">
+        <span class="gs-secnum">02</span>
+        <h2 class="gs-sectitle">Color</h2>
+        <p class="gs-secnote">Warm neutrals carry the page; matcha is the brand voice; yolk is the single accent reserved for underlines, hovers, and "why this matters" callouts.</p>
+      </div>
+
+      <div class="gs-block">
+        <p class="gs-subhead">Surfaces &amp; ink</p>
+        <div class="gs-swatches">
+          <div class="gs-sw"><span class="chip" style="background:#FAF7EF"></span><div class="meta"><div class="nm">Oat</div><div class="var">--oat</div><div class="hex">#FAF7EF</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#FFFFFF"></span><div class="meta"><div class="nm">Paper</div><div class="var">--paper</div><div class="hex">#FFFFFF</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#23211B"></span><div class="meta"><div class="nm">Ink</div><div class="var">--ink</div><div class="hex">#23211B</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#4C483E"></span><div class="meta"><div class="nm">Ink 2</div><div class="var">--ink-2</div><div class="hex">#4C483E</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#777165"></span><div class="meta"><div class="nm">Muted</div><div class="var">--muted</div><div class="hex">#777165</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#E8E2D5"></span><div class="meta"><div class="nm">Line</div><div class="var">--line</div><div class="hex">#E8E2D5</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#DAD3C3"></span><div class="meta"><div class="nm">Line 2</div><div class="var">--line-2</div><div class="hex">#DAD3C3</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#26241D"></span><div class="meta"><div class="nm">Terminal</div><div class="var">terminal bg</div><div class="hex">#26241D</div></div></div>
+        </div>
+      </div>
+
+      <div class="gs-block">
+        <p class="gs-subhead">Matcha — brand</p>
+        <div class="gs-swatches">
+          <div class="gs-sw"><span class="chip" style="background:#6E8B57"></span><div class="meta"><div class="nm">Matcha</div><div class="var">--matcha</div><div class="hex">#6E8B57</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#4E6B3A"></span><div class="meta"><div class="nm">Matcha Deep</div><div class="var">--matcha-deep</div><div class="hex">#4E6B3A</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#EDF1E5"></span><div class="meta"><div class="nm">Matcha Tint</div><div class="var">--matcha-tint</div><div class="hex">#EDF1E5</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#DBE3CF"></span><div class="meta"><div class="nm">Tint Border</div><div class="var">on tint</div><div class="hex">#DBE3CF</div></div></div>
+        </div>
+      </div>
+
+      <div class="gs-block">
+        <p class="gs-subhead">Yolk — accent</p>
+        <div class="gs-swatches">
+          <div class="gs-sw"><span class="chip" style="background:#E8B23C"></span><div class="meta"><div class="nm">Yolk</div><div class="var">--yolk</div><div class="hex">#E8B23C</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#8E6416"></span><div class="meta"><div class="nm">Yolk Deep</div><div class="var">--yolk-deep</div><div class="hex">#8E6416</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#FBEDC6"></span><div class="meta"><div class="nm">Yolk Tint</div><div class="var">--yolk-tint</div><div class="hex">#FBEDC6</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#6A5320"></span><div class="meta"><div class="nm">Yolk Text</div><div class="var">on tint</div><div class="hex">#6A5320</div></div></div>
+        </div>
+      </div>
+
+      <div class="gs-block">
+        <p class="gs-subhead">Language dots — used on repo / lesson cards</p>
+        <div class="gs-swatches">
+          <div class="gs-sw"><span class="chip" style="background:#6E8B57"></span><div class="meta"><div class="nm">Markdown</div><div class="hex">#6E8B57</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#3178C6"></span><div class="meta"><div class="nm">TypeScript</div><div class="hex">#3178C6</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#F9AC00"></span><div class="meta"><div class="nm">MDX</div><div class="hex">#F9AC00</div></div></div>
+          <div class="gs-sw"><span class="chip" style="background:#E8B23C"></span><div class="meta"><div class="nm">Docs</div><div class="hex">#E8B23C</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 · TYPOGRAPHY ============ -->
+  <section class="gs-sec">
+    <div class="gs-wrap">
+      <div class="gs-sechead">
+        <span class="gs-secnum">03</span>
+        <h2 class="gs-sectitle">Typography</h2>
+        <p class="gs-secnote">Three working faces plus a script for signature moments. Headlines run serif at tight tracking; the grotesk handles UI and body; mono labels anything technical.</p>
+      </div>
+
+      <div class="gs-fonts">
+        <div class="gs-font">
+          <div class="big" style="font-family:var(--serif);">Aa</div>
+          <div class="role">Headlines</div>
+          <div class="fam">Newsreader · 400 / italic</div>
+          <div class="glyphs" style="font-family:var(--serif);">The quick brown fox — <em>jumps</em> 0123</div>
+        </div>
+        <div class="gs-font">
+          <div class="big" style="font-family:var(--sans);font-weight:700;">Aa</div>
+          <div class="role">UI &amp; Body</div>
+          <div class="fam">Hanken Grotesk · 400–700</div>
+          <div class="glyphs" style="font-family:var(--sans);">The quick brown fox — <b>jumps</b> 0123</div>
+        </div>
+        <div class="gs-font">
+          <div class="big" style="font-family:var(--mono);font-weight:700;">Aa</div>
+          <div class="role">Code &amp; Meta</div>
+          <div class="fam">Space Mono · 400 / 700</div>
+          <div class="glyphs" style="font-family:var(--mono);font-size:13px;">patriciagoh/repo ★ 412</div>
+        </div>
+      </div>
+
+      <p class="gs-subhead">Type scale</p>
+
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Display / H1</div><div class="det">Newsreader · 54px<br>tracking −0.025em · 1.02</div></div>
+        <div class="demo"><span style="font-family:var(--serif);font-size:54px;line-height:1.02;letter-spacing:-0.025em;">Running humane <em style="font-style:italic;color:var(--matcha-deep);">teams</em>.</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Hero lead</div><div class="det">Newsreader · 35px<br>1.26 · max 19ch</div></div>
+        <div class="demo"><span style="font-family:var(--serif);font-size:35px;line-height:1.26;letter-spacing:-0.012em;">An Engineering Manager with a front-end <span style="font-style:italic;">&amp;</span> design forté.</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Section title</div><div class="det">Newsreader · 34px<br>tracking −0.02em · 1.1</div></div>
+        <div class="demo"><span style="font-family:var(--serif);font-size:34px;line-height:1.1;letter-spacing:-0.02em;">A small toolkit for running teams.</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Reach lead</div><div class="det">Newsreader · 26px · 1.25</div></div>
+        <div class="demo"><span style="font-family:var(--serif);font-size:26px;line-height:1.25;letter-spacing:-0.015em;">I read every note — whether about a role or a question.</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Eyebrow</div><div class="det">Hanken · 12.5px · 600<br>0.2em · UPPER · matcha-deep</div></div>
+        <div class="demo"><span class="hsec-eyebrow">Selected Work</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Body</div><div class="det">Hanken · 15.5px · 400<br>1.6 · ink-2 · max 42ch</div></div>
+        <div class="demo"><span style="font-family:var(--sans);font-size:15.5px;line-height:1.6;color:var(--ink-2);">This is where I experiment and showcase some of the work I've enjoyed building — including a few open-source tools.</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Meta key</div><div class="det">Hanken · 11px · 600<br>0.13em · UPPER · muted</div></div>
+        <div class="demo"><span style="font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:0.13em;text-transform:uppercase;color:var(--muted);">Currently</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Mono / stat</div><div class="det">Space Mono · 12.5px · 700</div></div>
+        <div class="demo"><span style="font-family:var(--mono);font-size:12.5px;color:var(--muted);"><b style="color:var(--ink-2);">★ 412</b> &nbsp; ⑂ 58 &nbsp; Apr 2026</span></div>
+      </div>
+      <div class="gs-spec">
+        <div class="lab"><div class="role">Script accent</div><div class="det">Sacramento · 38px<br>signature moments only</div></div>
+        <div class="demo"><span style="font-family:'Sacramento',cursive;font-size:38px;color:var(--ink);">Last seen in Vancouver</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 · SPACING / SHAPE ============ -->
+  <section class="gs-sec">
+    <div class="gs-wrap">
+      <div class="gs-sechead">
+        <span class="gs-secnum">04</span>
+        <h2 class="gs-sectitle">Shape &amp; depth</h2>
+        <p class="gs-secnote">Generous radii, hairline warm borders, and soft brown-tinted shadows. Layout maxes at 1180px with 48px gutters.</p>
+      </div>
+      <div class="gs-tiles">
+        <div class="gs-tile">
+          <div class="tt">Corner radii</div>
+          <div class="td">cards 12–16px · pills 999px</div>
+          <div class="gs-radii">
+            <div class="r" style="border-radius:8px;">8</div>
+            <div class="r" style="border-radius:12px;">12</div>
+            <div class="r" style="border-radius:14px;">14</div>
+            <div class="r" style="border-radius:16px;">16</div>
+            <div class="r" style="border-radius:999px;width:90px;">999</div>
+          </div>
+        </div>
+        <div class="gs-tile">
+          <div class="tt">Borders &amp; rules</div>
+          <div class="td">1px hairlines, warm not grey</div>
+          <div style="display:flex;flex-direction:column;gap:14px;margin-top:4px;">
+            <div style="height:0;border-top:1px solid var(--line);"></div>
+            <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">--line · #E8E2D5</div>
+            <div style="height:0;border-top:1px solid var(--line-2);"></div>
+            <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">--line-2 · #DAD3C3</div>
+            <div style="height:0;border-top:1px dashed #C3D0B2;"></div>
+            <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">dashed · CTA tiles</div>
+          </div>
+        </div>
+        <div class="gs-tile">
+          <div class="tt">Elevation</div>
+          <div class="td">brown-tinted, never black</div>
+          <div class="gs-shadowrow" style="margin-top:4px;">
+            <div class="sh gs-sh-card">card</div>
+            <div class="sh gs-sh-portrait">portrait</div>
+            <div class="sh gs-sh-badge">badge</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 · COMPONENTS ============ -->
+  <section class="gs-sec">
+    <div class="gs-wrap">
+      <div class="gs-sechead">
+        <span class="gs-secnum">05</span>
+        <h2 class="gs-sectitle">Components</h2>
+        <p class="gs-secnote">The live building blocks pulled straight from the homepage — hover any of them to see the motion and accent behavior.</p>
+      </div>
+
+      <!-- nav links + eyebrow -->
+      <div class="gs-block">
+        <p class="gs-subhead">Nav links &amp; section eyebrow</p>
+        <div class="gs-demo">
+          <nav class="hnav-links" style="margin-bottom:26px;">
+            <a class="here" href="#" onclick="return false">Home</a>
+            <a href="#" onclick="return false">Work</a>
+            <a href="#" onclick="return false">Reach out</a>
+          </nav>
+          <div class="hsec-eyebrow">Selected Work</div>
+        </div>
+        <p class="gs-caption">Active nav item carries a <span class="tok">--yolk</span> underline. Eyebrow = matcha rule + tracked uppercase label.</p>
+      </div>
+
+      <!-- chip + buttons -->
+      <div class="gs-block">
+        <p class="gs-subhead">Chip &amp; buttons</p>
+        <div class="gs-demo" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
+          <span class="d2-chip">5 repos · open source · MIT</span>
+          <a class="reach-cta" href="#" onclick="return false" style="margin-top:0;">Book a 20-min coffee</a>
+          <a class="d2-link" href="#" onclick="return false">View <span class="ar">→</span></a>
+        </div>
+        <p class="gs-caption"><b>Mono chip</b> on matcha tint · <b>solid ink button</b> (hovers to matcha-deep + lift) · <b>inline link</b> with sliding arrow.</p>
+      </div>
+
+      <!-- meta items -->
+      <div class="gs-block">
+        <p class="gs-subhead">Hero meta items</p>
+        <div class="gs-demo">
+          <div class="hero-meta" style="margin-top:0;">
+            <div class="mi"><span class="mk">Currently</span><span class="mv">Engineering Manager</span></div>
+            <div class="mi"><span class="mk">Based in</span><span class="mv">Vancouver, BC 🇨🇦</span></div>
+            <div class="mi"><span class="mk">Open to</span><span class="mv"><span class="av">Coffee &amp; collaborations</span></span></div>
+          </div>
+        </div>
+        <p class="gs-caption">Key/value stacks. The "available" dot uses a matcha pulse ring <span class="tok">rgba(110,139,87,.18)</span>.</p>
+      </div>
+
+      <!-- repo card -->
+      <div class="gs-block">
+        <p class="gs-subhead">Repo card &amp; CTA tile</p>
+        <div class="gs-demo">
+          <div class="d2-grid">
+            <div class="d2-card">
+              <div class="d2-cardtop">
+                <span class="d2-repo"><span class="slash">patriciagoh/</span>manager-readme</span>
+                <span class="d2-lang"><span class="ld" style="background:#6E8B57"></span>Markdown</span>
+              </div>
+              <p class="d2-cdesc">A fill-in-the-blank "Manager README" — how I work, what I value, and what a new report can expect in the first 30 days.</p>
+              <div class="d2-why">
+                <span class="lab">Why</span>
+                <span class="txt">Cuts weeks off the "how do I read my new manager" guessing game.</span>
+              </div>
+              <div class="d2-cardfoot">
+                <div class="d2-stats"><span><b>★ 412</b></span><span>⑂ 58</span><span>Apr 2026</span></div>
+                <a class="d2-link" href="#" onclick="return false">View <span class="ar">→</span></a>
+              </div>
+            </div>
+            <a class="d2-cta" href="#" onclick="return false">
+              <span class="ttl">More on GitHub</span>
+              <span class="sub">Forks, issues, and a few experiments that didn't make this list.</span>
+              <span class="go">github.com/patriciagoh <span class="ar">→</span></span>
+            </a>
+          </div>
+        </div>
+        <p class="gs-caption"><b>Card</b> lifts 3px on hover with a brown shadow. The <span class="tok">.d2-why</span> block on yolk tint is the signature "why this matters" device. <b>CTA tile</b> uses a dashed matcha border.</p>
+      </div>
+
+      <!-- reach cards -->
+      <div class="gs-block">
+        <p class="gs-subhead">Contact cards</p>
+        <div class="gs-demo">
+          <div class="reach-grid">
+            <div class="reach-card warm">
+              <div class="reach-k">Say hello</div>
+              <div class="reach-lead">I read every note — whether it's about a role, a collaboration, or a question about one of the repos.</div>
+              <a class="reach-email" href="#" onclick="return false"><span class="u">bypatriciagoh@gmail.com</span><span class="ar">→</span></a>
+            </div>
+            <div class="reach-card">
+              <div class="reach-k">Find me elsewhere</div>
+              <div class="reach-links">
+                <a href="#" onclick="return false">LinkedIn <span class="ar">↗</span></a>
+                <a href="#" onclick="return false">GitHub <span class="ar">↗</span></a>
+                <a href="#" onclick="return false">Instagram <span class="ar">↗</span></a>
+                <a href="#" onclick="return false">Moondust Collective <span class="ar">↗</span></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="gs-caption"><b>Warm card</b> uses a matcha gradient + serif lead; the email underline and link-list both animate on hover.</p>
+      </div>
+
+      <!-- index row (from styles.css d1) -->
+      <div class="gs-block">
+        <p class="gs-subhead">Editorial list row</p>
+        <div class="gs-demo on-paper" style="padding-top:8px;padding-bottom:8px;">
+          <div class="d1-list" style="border-top:none;">
+            <div class="d1-row">
+              <div class="d1-num">01</div>
+              <div class="d1-main">
+                <span class="d1-name">growth-frames</span>
+                <p class="d1-desc">An open engineering career ladder plus a kit for running growth conversations that don't feel like performance theater.</p>
+              </div>
+              <div class="d1-meta">
+                <div class="d1-langline"><span class="ld" style="background:#3178C6"></span>TypeScript</div>
+                <div class="d1-substats"><span>★ 633</span><span>⑂ 91</span></div>
+              </div>
+              <div class="d1-arrow">→</div>
+            </div>
+          </div>
+        </div>
+        <p class="gs-caption">Hover slides the row right and paints a yolk wash + name underline. Numerals are mono.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 · MOTION ============ -->
+  <section class="gs-sec">
+    <div class="gs-wrap">
+      <div class="gs-sechead">
+        <span class="gs-secnum">06</span>
+        <h2 class="gs-sectitle">Motion &amp; interaction</h2>
+        <p class="gs-secnote">A tight vocabulary: short <span class="tok">ease</span> transitions on hover, two slow ambient loops. Nothing bounces; everything settles. Hover the tiles to feel each pattern.</p>
+      </div>
+
+      <div class="gs-block">
+        <p class="gs-subhead">Timing tokens</p>
+        <div class="gs-timing">
+          <div class="gs-dur"><div class="ms">.18s</div><div class="use">Color-only shifts — nav links, text hovers</div><div class="bar"><i></i></div></div>
+          <div class="gs-dur"><div class="ms">.20s</div><div class="use">The workhorse — lifts, arrows, buttons, indents</div><div class="bar"><i></i></div></div>
+          <div class="gs-dur"><div class="ms">.22s</div><div class="use">List rows — slide + background wash together</div><div class="bar"><i></i></div></div>
+          <div class="gs-dur"><div class="ms">.25s</div><div class="use">Underline grow — the slowest, most deliberate</div><div class="bar"><i></i></div></div>
+        </div>
+        <p class="gs-caption">Every transition uses plain <b>ease</b> — no custom curves, no spring. Easing stays invisible; the timing does the work.</p>
+      </div>
+
+      <div class="gs-block">
+        <p class="gs-subhead">Hover patterns</p>
+        <div class="gs-moves">
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Lift</span><span class="mt">translateY(−3px) · .2s</span></div>
+            <div class="stage"><span class="demo-lift">Card</span></div>
+            <div class="hintrow">cards rise + gain a brown shadow</div>
+          </div>
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Arrow nudge</span><span class="mt">translateX(4px) · .2s</span></div>
+            <div class="stage"><span class="demo-arrow">View <span class="ar">→</span></span></div>
+            <div class="hintrow">link arrows slide toward the action</div>
+          </div>
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Underline grow</span><span class="mt">0→100% · .25s</span></div>
+            <div class="stage"><span class="demo-ul">Moondust Collective</span></div>
+            <div class="hintrow">matcha rule wipes in (yolk on hover)</div>
+          </div>
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Indent</span><span class="mt">padding-left · .2s</span></div>
+            <div class="stage"><span class="demo-indent">LinkedIn ↗</span></div>
+            <div class="hintrow">list items step right + go matcha</div>
+          </div>
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Row wash</span><span class="mt">slide + bg · .22s</span></div>
+            <div class="stage"><span class="demo-wash">growth-frames</span></div>
+            <div class="hintrow">yolk gradient fades in left-to-right</div>
+          </div>
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Button</span><span class="mt">lift + color · .2s</span></div>
+            <div class="stage"><span class="demo-btn">Book a coffee</span></div>
+            <div class="hintrow">ink → matcha-deep, rises 2px</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gs-block">
+        <p class="gs-subhead">Ambient loops</p>
+        <div class="gs-moves">
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Badge spin</span><span class="mt">360° · 18s linear</span></div>
+            <div class="stage">
+              <div class="badge" style="position:relative;right:auto;bottom:auto;width:88px;height:88px;">
+                <svg class="ring" viewBox="0 0 100 100" width="88" height="88">
+                  <defs><path id="badgeCircle2" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" /></defs>
+                  <text font-size="9" letter-spacing="1.9" fill="#4C483E" font-weight="600" style="font-family:var(--sans)"><textPath href="#badgeCircle2" startOffset="0">BY PATRICIA GOH · MADE IN VANCOUVER · </textPath></text>
+                </svg>
+                <span class="star">✶</span>
+              </div>
+            </div>
+            <div class="hintrow">slow, continuous — never speeds up</div>
+          </div>
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Available pulse</span><span class="mt">ring · 2s ease-out</span></div>
+            <div class="stage"><span class="demo-pulse"></span></div>
+            <div class="hintrow">the matcha "open to" status dot</div>
+          </div>
+          <div class="gs-move">
+            <div class="mh"><span class="mn">Terminal cursor</span><span class="mt">blink · 1.1s steps</span></div>
+            <div class="stage" style="background:#26241D;"><span class="demo-cursor"></span></div>
+            <div class="hintrow">hard on/off — no fade</div>
+          </div>
+        </div>
+        <p class="gs-caption">Loops are slow and decorative. Respect <span class="tok">prefers-reduced-motion</span> before shipping any of these to production.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 · VOICE ============ -->
+  <section class="gs-sec">
+    <div class="gs-wrap">
+      <div class="gs-sechead">
+        <span class="gs-secnum">07</span>
+        <h2 class="gs-sectitle">Voice &amp; principles</h2>
+        <p class="gs-secnote">How the words and the warmth work together.</p>
+      </div>
+      <div class="d2-grid">
+        <div class="d2-card"><div class="d2-cardtop"><span class="d2-repo">warm, not corporate</span></div><p class="d2-cdesc">First-person, a little wry. "Powered by hot chocolate." Human details — a CJK name, a Vancouver flag, washi tape — keep it personal.</p></div>
+        <div class="d2-card"><div class="d2-cardtop"><span class="d2-repo">one accent, used sparingly</span></div><p class="d2-cdesc">Matcha is the brand; yolk is the highlighter. Reserve yolk for underlines, hovers, and the "Why" block — never as a background field.</p></div>
+        <div class="d2-card"><div class="d2-cardtop"><span class="d2-repo">serif thinks, sans works</span></div><p class="d2-cdesc">Ideas and headlines speak in Newsreader; interface, body, and labels stay in Hanken Grotesk. Mono is for anything that reads as code.</p></div>
+        <div class="d2-card"><div class="d2-cardtop"><span class="d2-repo">earn every element</span></div><p class="d2-cdesc">Each card answers "so what?" with a one-line Why. No filler stats, no decorative gradients — generous whitespace over density.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="gs-wrap">
+    <div class="gs-end">
+      <div>
+        <span class="script">Matcha Oat</span>
+        <svg class="zig" width="58" height="9" viewBox="0 0 58 9" fill="none" style="margin-top:4px;">
+          <path d="M1 5 L6 1.5 L11 6.5 L16 1.5 L21 6.5 L26 1.5 L31 6.5 L36 1.5 L41 6.5 L46 1.5 L51 6.5 L56 2" stroke="#6E8B57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="note">Design system extracted from Homepage.html<br>patriciagoh.com · © 2024</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
