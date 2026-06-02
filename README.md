@@ -1,3 +1,40 @@
+# matcha-oat
+
+The shared **design-token source of truth** for patriciagoh.com projects — CSS custom properties +
+a Tailwind preset, **WCAG 2.2 AA**. Change a color or font here once; every consumer updates.
+
+**Live style guide:** https://patriciagoh.github.io/matcha-oat/
+
+## Use it
+
+**Tailwind / build apps** (`wcag-explainer`):
+```bash
+npm i github:patriciagoh/matcha-oat
+```
+```js
+// tailwind.config.js (ESM)
+import matchaOat from "matcha-oat/tailwind-preset";
+export default { presets: [matchaOat], content: ["./index.html", "./src/**/*.{ts,tsx}"] };
+```
+```ts
+// once, globally
+import "matcha-oat/tokens.css";
+import "matcha-oat/fonts.css";
+```
+Then use semantic utilities: `bg-oat`, `text-ink`, `text-matcha-deep`, `font-serif`, `font-mono`.
+
+**Static apps** (`a11y-design-review-checklist`): vendor `tokens.css` (git submodule or a sync
+script) and reference `var(--…)`. Link `fonts.css` for the web fonts.
+
+## The one rule
+Real values live only in `tokens.css` (delivery in `fonts.css`). Consumers reference tokens — never
+hardcode a hex or font. CI guardrail: `node node_modules/matcha-oat/scripts/check-no-raw-values.mjs <your-files>`.
+
+## Accessibility
+WCAG 2.2 AA — see [ARCHITECTURE.md](ARCHITECTURE.md).
+
+---
+
 # Handoff: Matcha Oat — patriciagoh.com Design System
 
 ## Overview
