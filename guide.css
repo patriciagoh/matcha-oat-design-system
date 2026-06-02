@@ -20,7 +20,7 @@
 .gs-tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px;}
 .gs-tag{
   font-family:var(--mono);font-size:12px;color:var(--matcha-deep);background:var(--matcha-tint);
-  border:1px solid #DBE3CF;border-radius:999px;padding:7px 14px;
+  border:1px solid var(--matcha-tint-border);border-radius:999px;padding:7px 14px;
 }
 
 /* ---------- section scaffolding ---------- */
@@ -78,7 +78,7 @@
 .gs-tile .tt{font-size:13px;font-weight:600;color:var(--ink);margin-bottom:4px;}
 .gs-tile .td{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-bottom:18px;}
 .gs-radii{display:flex;gap:14px;align-items:flex-end;flex-wrap:wrap;}
-.gs-radii .r{background:var(--matcha-tint);border:1px solid #DBE3CF;width:62px;height:62px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;font-family:var(--mono);font-size:10.5px;color:var(--matcha-deep);}
+.gs-radii .r{background:var(--matcha-tint);border:1px solid var(--matcha-tint-border);width:62px;height:62px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;font-family:var(--mono);font-size:10.5px;color:var(--matcha-deep);}
 .gs-shadowrow{display:flex;gap:20px;flex-wrap:wrap;}
 .gs-shadowrow .sh{width:90px;height:64px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font-family:var(--mono);font-size:10px;color:var(--muted);display:flex;align-items:flex-end;padding:6px;}
 .gs-sh-card{box-shadow:0 14px 30px rgba(60,50,30,0.10);}

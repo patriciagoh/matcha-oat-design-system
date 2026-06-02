@@ -2,28 +2,8 @@
    Selected Work — shared tokens + site frame + 4 directions
    Inferred warm "matcha oat" aesthetic for patriciagoh.com
    ============================================================ */
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap');
-
-:root{
-  --oat:#FAF7EF;
-  --paper:#FFFFFF;
-  --ink:#23211B;
-  --ink-2:#4C483E;
-  --muted:#777165;
-  --line:#E8E2D5;
-  --line-2:#DAD3C3;
-  --matcha:#6E8B57;
-  --matcha-deep:#4E6B3A;
-  --matcha-tint:#EDF1E5;
-  --yolk:#E8B23C;
-  --yolk-deep:#8E6416;
-  --yolk-tint:#FBEDC6;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --sans:"Hanken Grotesk",system-ui,-apple-system,sans-serif;
-  --mono:"Space Mono",ui-monospace,SFMono-Regular,monospace;
-  --focus:2px solid var(--matcha-deep); /* WCAG 2.4.7 — 5.6:1 ring */
-  --focus-offset:2px;
-}
+/* Design tokens + web fonts are the single source: tokens.css + fonts.css,
+   linked before this file in index.html. styles.css holds only component styles. */
 
 .sw-frame *{box-sizing:border-box;margin:0;padding:0;}
 .sw-frame{
@@ -125,7 +105,7 @@
 .d2-title{font-family:var(--serif);font-weight:400;font-size:40px;line-height:1.05;letter-spacing:-0.02em;margin-top:14px;max-width:20ch;}
 .d2-chip{
   flex:0 0 auto;font-family:var(--mono);font-size:12.5px;color:var(--matcha-deep);
-  background:var(--matcha-tint);border:1px solid #DBE3CF;border-radius:999px;padding:8px 15px;
+  background:var(--matcha-tint);border:1px solid var(--matcha-tint-border);border-radius:999px;padding:8px 15px;
 }
 .d2-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
 .d2-card{
@@ -148,7 +128,7 @@
   font-size:10.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;
   color:var(--yolk-deep);flex:0 0 auto;padding-top:2px;
 }
-.d2-why .txt{font-size:13.5px;line-height:1.45;color:#6A5320;font-weight:500;}
+.d2-why .txt{font-size:13.5px;line-height:1.45;color:var(--yolk-tint-text);font-weight:500;}
 .d2-cardfoot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;padding-top:4px;border-top:1px solid var(--line);}
 .d2-stats{display:flex;gap:16px;font-family:var(--mono);font-size:12.5px;color:var(--muted);padding-top:13px;}
 .d2-stats b{color:var(--ink-2);font-weight:700;}

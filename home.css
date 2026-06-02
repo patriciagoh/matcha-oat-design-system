@@ -1,6 +1,5 @@
-/* home.css — homepage layout for patriciagoh.com (matcha-oat)
-   Loaded AFTER styles.css (which holds tokens + the d2 toolkit grid). */
-@import url('https://fonts.googleapis.com/css2?family=Sacramento&display=swap');
+/* home.css — homepage layout for patriciagoh.com (matcha-oat).
+   Tokens + fonts come from tokens.css + fonts.css (linked first in index.html). */
 
 .home{background:var(--oat);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;min-height:100%;}
 :where(.home) a{color:inherit;}
