@@ -2,13 +2,13 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Stand up `/Users/patricia/matcha-oat` as the single source of truth for the Matcha Oat design system — the WCAG-AA `tokens.css` plus a Tailwind preset that derives from those same variables, a reusable "no raw values" guardrail, the living style guide, and OSS hygiene — installable GitHub-only.
+**Goal:** Stand up `/Users/patricia/matcha-oat-design-system` as the single source of truth for the Matcha Oat design system — the WCAG-AA `tokens.css` plus a Tailwind preset that derives from those same variables, a reusable "no raw values" guardrail, the living style guide, and OSS hygiene — installable GitHub-only.
 
 **Architecture:** `tokens.css` holds every real value as CSS custom properties. `tailwind-preset.js` (ESM) maps Tailwind's theme onto `var(--…)`, so tokens.css stays the only place values live even for Tailwind. Consumers install via git dependency (build apps) or submodule/sync (static apps). A guardrail script (shipped here, run by consumers' CI) fails on hardcoded hex/font literals.
 
 **Tech Stack:** Plain CSS custom properties, an ESM Tailwind preset, Node `node --test`, GitHub Actions, GitHub Pages.
 
-**Repo:** `/Users/patricia/matcha-oat` (already `git init`-ed; the spec is committed).
+**Repo:** `/Users/patricia/matcha-oat-design-system` (already `git init`-ed; the spec is committed).
 
 **Source of files:** the WCAG-AA handoff at `/Users/patricia/Downloads/design_handoff_matcha_oat/`.
 
@@ -17,7 +17,7 @@
 ## File Structure (target)
 
 ```
-matcha-oat/
+matcha-oat-design-system/
 ├── tokens.css            # canonical CSS custom properties (the single source)
 ├── fonts.css             # Google Fonts @import + fallbacks (one place to swap fonts)
 ├── tailwind-preset.js    # ESM preset mapping Tailwind theme → var(--…)
@@ -31,7 +31,7 @@ matcha-oat/
 ├── tests/
 │   ├── tailwind-preset.test.js   # preset shape
 │   └── check-no-raw-values.test.js  # guardrail behavior (fixtures)
-├── package.json          # name "matcha-oat", ESM, exports, scripts
+├── package.json          # name "matcha-oat-design-system", ESM, exports, scripts
 ├── README.md             # what it is + how to consume + maintenance rule + AA
 ├── LICENSE  CONTRIBUTING.md  CODE_OF_CONDUCT.md  SECURITY.md  ARCHITECTURE.md
 └── .github/{workflows/ci.yml, workflows/deploy-pages.yml, ISSUE_TEMPLATE/*, PULL_REQUEST_TEMPLATE.md}
@@ -46,7 +46,7 @@ matcha-oat/
 - [ ] **Step 1: Copy the system files (not the throwaway preview)**
 
 ```bash
-cd /Users/patricia/matcha-oat
+cd /Users/patricia/matcha-oat-design-system
 SRC="/Users/patricia/Downloads/design_handoff_matcha_oat"
 cp "$SRC/tokens.css" "$SRC/styles.css" "$SRC/home.css" "$SRC/guide.css" "$SRC/README.md" .
 cp -R "$SRC/assets" .
@@ -147,7 +147,7 @@ git -c user.name='Patricia Goh' -c user.email='patricia.goh@ada.support' commit 
 
 ```json
 {
-  "name": "matcha-oat",
+  "name": "matcha-oat-design-system",
   "version": "1.0.0",
   "private": true,
   "description": "Matcha Oat — shared design-token source for patriciagoh.com projects: CSS custom properties + a Tailwind preset, WCAG 2.2 AA. Distributed via GitHub (no npm registry).",
@@ -192,7 +192,7 @@ test('preset exposes the three workhorse font families as variables', () => {
 
 - [ ] **Step 3: Run it, watch it fail**
 
-Run: `cd /Users/patricia/matcha-oat && node --test`
+Run: `cd /Users/patricia/matcha-oat-design-system && node --test`
 Expected: FAIL — `Cannot find module '../tailwind-preset.js'`.
 
 - [ ] **Step 4: Write `tailwind-preset.js`**
@@ -204,9 +204,9 @@ Expected: FAIL — `Cannot find module '../tailwind-preset.js'`.
  * tokens.css remains the single source of truth even for Tailwind utilities.
  *
  * Usage (consumer tailwind.config.js, ESM):
- *   import matchaOat from "matcha-oat/tailwind-preset";
+ *   import matchaOat from "matcha-oat-design-system/tailwind-preset";
  *   export default { presets: [matchaOat], content: [...] };
- * and once globally:  import "matcha-oat/tokens.css"; import "matcha-oat/fonts.css";
+ * and once globally:  import "matcha-oat-design-system/tokens.css"; import "matcha-oat-design-system/fonts.css";
  */
 export default {
   theme: {
@@ -258,7 +258,7 @@ export default {
 
 - [ ] **Step 5: Run it, watch it pass**
 
-Run: `cd /Users/patricia/matcha-oat && node --test`
+Run: `cd /Users/patricia/matcha-oat-design-system && node --test`
 Expected: PASS (2 tests).
 
 - [ ] **Step 6: Commit**
@@ -313,7 +313,7 @@ test('fails on a raw font-family literal', () => {
 
 - [ ] **Step 2: Run it, watch it fail**
 
-Run: `cd /Users/patricia/matcha-oat && node --test`
+Run: `cd /Users/patricia/matcha-oat-design-system && node --test`
 Expected: the three guardrail tests FAIL — module not found.
 
 - [ ] **Step 3: Write `scripts/check-no-raw-values.mjs`**
@@ -323,7 +323,7 @@ Expected: the three guardrail tests FAIL — module not found.
 /**
  * Guardrail: fail if raw color hexes or font-family literals appear in the
  * given files. Consumers run this in CI against their own app styles/markup so
- * design values only ever come from matcha-oat tokens.
+ * design values only ever come from matcha-oat-design-system tokens.
  *
  * Usage: node check-no-raw-values.mjs <file...>
  */
@@ -350,7 +350,7 @@ for (const file of files) {
 }
 
 if (violations.length) {
-  console.error("Hardcoded design values found (use matcha-oat tokens):\n" + violations.join("\n"));
+  console.error("Hardcoded design values found (use matcha-oat-design-system tokens):\n" + violations.join("\n"));
   process.exit(1);
 }
 console.log(`OK — no raw design values in ${files.length} file(s).`);
@@ -358,7 +358,7 @@ console.log(`OK — no raw design values in ${files.length} file(s).`);
 
 - [ ] **Step 4: Run it, watch it pass**
 
-Run: `cd /Users/patricia/matcha-oat && node --test`
+Run: `cd /Users/patricia/matcha-oat-design-system && node --test`
 Expected: all tests PASS (preset 2 + guardrail 3 = 5).
 
 - [ ] **Step 5: Commit**
@@ -400,7 +400,7 @@ The latest `main` is the only supported version.
 - [ ] **Step 4: CONTRIBUTING.md**
 
 ```markdown
-# Contributing to matcha-oat
+# Contributing to matcha-oat-design-system
 
 This repo is the **single source of truth** for the Matcha Oat design system. Consumers
 (`wcag-explainer`, `a11y-design-review-checklist`) derive their look from it.
@@ -427,7 +427,7 @@ dependency / submodule. Keep WCAG 2.2 AA — see ARCHITECTURE.md.
 ```markdown
 # Architecture
 
-`matcha-oat` is the single source of truth for the Matcha Oat design system.
+`matcha-oat-design-system` is the single source of truth for the Matcha Oat design system.
 
 | File | What it is |
 |---|---|
@@ -438,8 +438,8 @@ dependency / submodule. Keep WCAG 2.2 AA — see ARCHITECTURE.md.
 | `scripts/check-no-raw-values.mjs` | Guardrail consumers run in CI against their own files |
 
 ## How consumers stay in sync
-- **Build apps (Tailwind):** `npm i github:patriciagoh/matcha-oat`,
-  `presets: [matchaOat]` in `tailwind.config.js`, `import "matcha-oat/tokens.css"`. Semantic
+- **Build apps (Tailwind):** `npm i github:patriciagoh/matcha-oat-design-system`,
+  `presets: [matchaOat]` in `tailwind.config.js`, `import "matcha-oat-design-system/tokens.css"`. Semantic
   utilities (`bg-oat`, `text-matcha-deep`, `font-serif`) resolve to the variables.
 - **Static apps:** vendor `tokens.css` via git submodule or a sync script; reference `var(--…)`.
 
@@ -507,7 +507,7 @@ jobs:
 blank_issues_enabled: false
 contact_links:
   - name: The living style guide
-    url: https://patriciagoh.github.io/matcha-oat/
+    url: https://patriciagoh.github.io/matcha-oat-design-system/
     about: See every token, type spec, and component rendered live.
 ```
 
@@ -553,28 +553,28 @@ git -c user.name='Patricia Goh' -c user.email='patricia.goh@ada.support' commit 
 - [ ] **Step 1: Prepend a "Using this design system" section** above the existing handoff content:
 
 ```markdown
-# matcha-oat
+# matcha-oat-design-system
 
 The shared **design-token source of truth** for patriciagoh.com projects — CSS custom properties +
 a Tailwind preset, **WCAG 2.2 AA**. Change a color or font here once; every consumer updates.
 
-**Live style guide:** https://patriciagoh.github.io/matcha-oat/
+**Live style guide:** https://patriciagoh.github.io/matcha-oat-design-system/
 
 ## Use it
 
 **Tailwind / build apps** (`wcag-explainer`):
 ```bash
-npm i github:patriciagoh/matcha-oat
+npm i github:patriciagoh/matcha-oat-design-system
 ```
 ```js
 // tailwind.config.js (ESM)
-import matchaOat from "matcha-oat/tailwind-preset";
+import matchaOat from "matcha-oat-design-system/tailwind-preset";
 export default { presets: [matchaOat], content: ["./index.html", "./src/**/*.{ts,tsx}"] };
 ```
 ```ts
 // once, globally
-import "matcha-oat/tokens.css";
-import "matcha-oat/fonts.css";
+import "matcha-oat-design-system/tokens.css";
+import "matcha-oat-design-system/fonts.css";
 ```
 Then use semantic utilities: `bg-oat`, `text-ink`, `text-matcha-deep`, `font-serif`, `font-mono`.
 
@@ -583,7 +583,7 @@ script) and reference `var(--…)`. Link `fonts.css` for the web fonts.
 
 ## The one rule
 Real values live only in `tokens.css` (delivery in `fonts.css`). Consumers reference tokens — never
-hardcode a hex or font. CI guardrail: `node node_modules/matcha-oat/scripts/check-no-raw-values.mjs <your-files>`.
+hardcode a hex or font. CI guardrail: `node node_modules/matcha-oat-design-system/scripts/check-no-raw-values.mjs <your-files>`.
 
 ## Accessibility
 WCAG 2.2 AA — see [ARCHITECTURE.md](ARCHITECTURE.md).
@@ -596,7 +596,7 @@ WCAG 2.2 AA — see [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ```bash
 git add README.md
-git -c user.name='Patricia Goh' -c user.email='patricia.goh@ada.support' commit -m "docs: README — how to consume matcha-oat"
+git -c user.name='Patricia Goh' -c user.email='patricia.goh@ada.support' commit -m "docs: README — how to consume matcha-oat-design-system"
 ```
 
 ---
@@ -605,14 +605,14 @@ git -c user.name='Patricia Goh' -c user.email='patricia.goh@ada.support' commit 
 
 - [ ] **Step 1: Tests green + lockfile created**
 
-Run: `cd /Users/patricia/matcha-oat && npm install && npm test`
+Run: `cd /Users/patricia/matcha-oat-design-system && npm install && npm test`
 Expected: 5 tests pass; `package-lock.json` now exists (commit it: `git add package-lock.json && git commit -m "chore: add lockfile"`).
 
 - [ ] **Step 2: Guardrail behaves on a real consumer-style file**
 
 Run:
 ```bash
-cd /Users/patricia/matcha-oat
+cd /Users/patricia/matcha-oat-design-system
 printf '.x{color:var(--ink)}' > /tmp/ok.css && node scripts/check-no-raw-values.mjs /tmp/ok.css   # OK
 printf '.x{color:#fff}' > /tmp/bad.css && node scripts/check-no-raw-values.mjs /tmp/bad.css; echo "exit=$?"   # exit=1
 ```

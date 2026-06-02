@@ -1,6 +1,6 @@
 # Architecture
 
-`matcha-oat` is the single source of truth for the Matcha Oat design system.
+`matcha-oat-design-system` is the single source of truth for the Matcha Oat design system.
 
 | File | What it is |
 |---|---|
@@ -11,8 +11,8 @@
 | `scripts/check-no-raw-values.mjs` | Guardrail consumers run in CI against their own files |
 
 ## How consumers stay in sync
-- **Build apps (Tailwind):** `npm i github:patriciagoh/matcha-oat`,
-  `presets: [matchaOat]` in `tailwind.config.js`, `import "matcha-oat/tokens.css"`. Semantic
+- **Build apps (Tailwind):** `npm i github:patriciagoh/matcha-oat-design-system`,
+  `presets: [matchaOat]` in `tailwind.config.js`, `import "matcha-oat-design-system/tokens.css"`. Semantic
   utilities (`bg-oat`, `text-matcha-deep`, `font-serif`) resolve to the variables.
 - **Static apps:** vendor `tokens.css` via git submodule or a sync script; reference `var(--…)`.
 

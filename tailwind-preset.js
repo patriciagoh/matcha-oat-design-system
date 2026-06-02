@@ -4,9 +4,9 @@
  * tokens.css remains the single source of truth even for Tailwind utilities.
  *
  * Usage (consumer tailwind.config.js, ESM):
- *   import matchaOat from "matcha-oat/tailwind-preset";
+ *   import matchaOat from "matcha-oat-design-system/tailwind-preset";
  *   export default { presets: [matchaOat], content: [...] };
- * and once globally:  import "matcha-oat/tokens.css"; import "matcha-oat/fonts.css";
+ * and once globally:  import "matcha-oat-design-system/tokens.css"; import "matcha-oat-design-system/fonts.css";
  *
  * Note: colors resolve to opaque var(--…) values, so Tailwind opacity modifiers
  * (bg-oat/50, text-ink/80) do NOT work — use color-mix() in CSS if you need alpha.

@@ -1,25 +1,25 @@
-# matcha-oat
+# matcha-oat-design-system
 
 The shared **design-token source of truth** for patriciagoh.com projects — CSS custom properties +
 a Tailwind preset, **WCAG 2.2 AA**. Change a color or font here once; every consumer updates.
 
-**Live style guide:** https://patriciagoh.github.io/matcha-oat/
+**Live style guide:** https://patriciagoh.github.io/matcha-oat-design-system/
 
 ## Use it
 
 **Tailwind / build apps** (`wcag-explainer`):
 ```bash
-npm i github:patriciagoh/matcha-oat
+npm i github:patriciagoh/matcha-oat-design-system
 ```
 ```js
 // tailwind.config.js (ESM)
-import matchaOat from "matcha-oat/tailwind-preset";
+import matchaOat from "matcha-oat-design-system/tailwind-preset";
 export default { presets: [matchaOat], content: ["./index.html", "./src/**/*.{ts,tsx}"] };
 ```
 ```ts
 // once, globally
-import "matcha-oat/tokens.css";
-import "matcha-oat/fonts.css";
+import "matcha-oat-design-system/tokens.css";
+import "matcha-oat-design-system/fonts.css";
 ```
 Then use semantic utilities: `bg-oat`, `text-ink`, `text-matcha-deep`, `font-serif`, `font-mono`.
 
@@ -28,7 +28,7 @@ script) and reference `var(--…)`. Link `fonts.css` for the web fonts.
 
 ## The one rule
 Real values live only in `tokens.css` (delivery in `fonts.css`). Consumers reference tokens — never
-hardcode a hex or font. CI guardrail: `node node_modules/matcha-oat/scripts/check-no-raw-values.mjs <your-files>`.
+hardcode a hex or font. CI guardrail: `node node_modules/matcha-oat-design-system/scripts/check-no-raw-values.mjs <your-files>`.
 
 ## Accessibility
 WCAG 2.2 AA — see [ARCHITECTURE.md](ARCHITECTURE.md).

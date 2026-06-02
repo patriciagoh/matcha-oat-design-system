@@ -1,4 +1,4 @@
-# Contributing to matcha-oat
+# Contributing to matcha-oat-design-system
 
 This repo is the **single source of truth** for the Matcha Oat design system. Consumers
 (`wcag-explainer`, `a11y-design-review-checklist`) derive their look from it.

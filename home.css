@@ -1,4 +1,4 @@
-/* home.css — homepage layout for patriciagoh.com (matcha-oat).
+/* home.css — homepage layout for patriciagoh.com (matcha-oat-design-system).
    Tokens + fonts come from tokens.css + fonts.css (linked first in index.html). */
 
 .home{background:var(--oat);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;min-height:100%;}

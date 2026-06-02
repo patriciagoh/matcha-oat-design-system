@@ -2,7 +2,7 @@
 /**
  * Guardrail: fail if raw color hexes or font-family literals appear in the
  * given files. Consumers run this in CI against their own app styles/markup so
- * design values only ever come from matcha-oat tokens.
+ * design values only ever come from matcha-oat-design-system tokens.
  *
  * Usage: node check-no-raw-values.mjs <file...>
  */
@@ -37,7 +37,7 @@ for (const file of files) {
 }
 
 if (violations.length) {
-  console.error("Hardcoded design values found (use matcha-oat tokens):\n" + violations.join("\n"));
+  console.error("Hardcoded design values found (use matcha-oat-design-system tokens):\n" + violations.join("\n"));
   process.exit(1);
 }
 console.log(`OK — no raw design values in ${files.length} file(s).`);

@@ -1,5 +1,5 @@
 {
-  "name": "matcha-oat",
+  "name": "matcha-oat-design-system",
   "version": "1.0.0",
   "private": true,
   "description": "Matcha Oat — shared design-token source for patriciagoh.com projects: CSS custom properties + a Tailwind preset, WCAG 2.2 AA. Distributed via GitHub (no npm registry).",
