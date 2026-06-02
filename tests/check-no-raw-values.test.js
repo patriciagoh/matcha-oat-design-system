@@ -30,3 +30,13 @@ test('fails on a raw font-family literal', () => {
   assert.equal(r.status, 1);
   assert.match(r.stderr, /font-family/i);
 });
+
+test('allows keyword font-family values (inherit/initial/sans-serif) — not literals', () => {
+  const r = run('.a{font-family:inherit}.b{font-family:initial}.c{font-family:sans-serif}.d{font-family:monospace}');
+  assert.equal(r.status, 0, r.stdout + r.stderr);
+});
+
+test('ignores hexes inside comments', () => {
+  const r = run('.x{ color: var(--matcha); /* was #6E8B57 */ }');
+  assert.equal(r.status, 0, r.stdout + r.stderr);
+});

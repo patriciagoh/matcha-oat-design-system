@@ -7,6 +7,11 @@
  *   import matchaOat from "matcha-oat/tailwind-preset";
  *   export default { presets: [matchaOat], content: [...] };
  * and once globally:  import "matcha-oat/tokens.css"; import "matcha-oat/fonts.css";
+ *
+ * Note: colors resolve to opaque var(--…) values, so Tailwind opacity modifiers
+ * (bg-oat/50, text-ink/80) do NOT work — use color-mix() in CSS if you need alpha.
+ * fontFamily values are strings (not arrays) on purpose: each var(--…) already
+ * holds the full font stack from tokens.css, so Tailwind passes it through verbatim.
  */
 export default {
   theme: {

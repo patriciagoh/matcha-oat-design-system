@@ -13,5 +13,11 @@
   "files": ["tokens.css", "fonts.css", "tailwind-preset.js", "styles.css", "guide.css", "home.css", "assets", "scripts"],
   "scripts": {
     "test": "node --test"
+  },
+  "peerDependencies": {
+    "tailwindcss": ">=3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "tailwindcss": { "optional": true }
   }
 }
