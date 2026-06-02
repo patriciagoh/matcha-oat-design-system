@@ -55,7 +55,10 @@ export default {
         card: "var(--shadow-card)", portrait: "var(--shadow-portrait)", badge: "var(--shadow-badge)",
       },
       maxWidth: { content: "var(--maxw)" },
-      transitionDuration: { color: "180ms", base: "200ms", row: "220ms", ul: "250ms" },
+      transitionDuration: {
+        color: "var(--dur-color)", base: "var(--dur-base)",
+        row: "var(--dur-row)", ul: "var(--dur-ul)",
+      },
     },
   },
 };

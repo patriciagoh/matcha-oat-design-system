@@ -23,7 +23,7 @@
 
   /* ---- Yolk (single accent — use sparingly) ---- */
   --yolk:         #E8B23C; /* underlines, active states, washes */
-  --yolk-deep:    #8E6416; /* "Why" labels, accent text — WCAG AA 4.5:1 on oat/paper/yolk-tint */
+  --yolk-deep:    #8E6416; /* "Why" labels, accent text — WCAG AA 4.9:1 on oat/paper, 4.5:1 on yolk-tint */
   --yolk-tint:    #FBEDC6; /* "Why this matters" callout field */
   --yolk-tint-text: #6A5320; /* text on yolk-tint — AA 6.3:1 */
 
