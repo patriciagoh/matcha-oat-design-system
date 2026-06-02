@@ -80,7 +80,7 @@ codebase's own component primitives.
 | `--matcha-deep` | `#4E6B3A` | Eyebrows, links, hover text |
 | `--matcha-tint` | `#EDF1E5` | Chip / tag / soft callout fields (border `#DBE3CF`) |
 | `--yolk` | `#E8B23C` | Underlines, active states, washes |
-| `--yolk-deep` | `#8E6416` | "Why" labels, accent text (WCAG AA 4.5:1) |
+| `--yolk-deep` | `#8E6416` | "Why" labels, accent text (WCAG AA 4.9:1) |
 | `--yolk-tint` | `#FBEDC6` | "Why this matters" callout (text `#6A5320`) |
 | terminal bg | `#26241D` | Dark surface (git-log motif) |
 
@@ -264,7 +264,7 @@ text, carry a non-color cue alongside any color-coded state, ship the focus ring
 ## Assets
 - `assets/portrait-warm.png` — hero portrait (object-position 50% 12%, aspect ~600/720).
   Replace with the real subject photo in production.
-- The zigzag, badge, and tape are pure SVG/CSS (see the components and `Design System.html`)
+- The zigzag, badge, and tape are pure SVG/CSS (see the components and `index.html`)
   — no image files needed.
 
 ## Files in this bundle
@@ -273,9 +273,9 @@ text, carry a non-color cue alongside any color-coded state, ship the focus ring
 | `tokens.css` | **Start here.** All design tokens as CSS custom properties. |
 | `styles.css` | Shared tokens + repo grid, editorial list, lesson, and terminal component CSS. |
 | `home.css` | Homepage layout (nav, hero, sections, contact, footer). |
-| `guide.css` | Style-guide chrome (only needed to render `Design System.html`). |
-| `Design System.html` | The living style guide — open in a browser to see every token, type spec, component, and motion pattern rendered live. |
+| `guide.css` | Style-guide chrome (only needed to render `index.html`). |
+| `index.html` | The living style guide — open in a browser to see every token, type spec, component, and motion pattern rendered live. |
 | `assets/portrait-warm.png` | Placeholder portrait. |
 
-To view the style guide locally, serve the folder and open `Design System.html`
+To view the style guide locally, serve the folder and open `index.html`
 (it links `styles.css`, `home.css`, `guide.css`).
