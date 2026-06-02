@@ -1,0 +1,35 @@
+#!/usr/bin/env node
+/**
+ * Guardrail: fail if raw color hexes or font-family literals appear in the
+ * given files. Consumers run this in CI against their own app styles/markup so
+ * design values only ever come from matcha-oat tokens.
+ *
+ * Usage: node check-no-raw-values.mjs <file...>
+ */
+import { readFileSync } from "node:fs";
+
+const files = process.argv.slice(2);
+if (files.length === 0) {
+  console.error("usage: check-no-raw-values.mjs <file...>");
+  process.exit(2);
+}
+
+const HEX = /#[0-9a-fA-F]{3,8}\b/;
+const violations = [];
+
+for (const file of files) {
+  const lines = readFileSync(file, "utf8").split("\n");
+  lines.forEach((line, i) => {
+    const hex = line.match(HEX);
+    if (hex) violations.push(`${file}:${i + 1}  raw color "${hex[0]}" — use a token`);
+    if (/font-family\s*:/i.test(line) && !/var\(--/.test(line)) {
+      violations.push(`${file}:${i + 1}  raw font-family — use var(--serif|--sans|--mono)`);
+    }
+  });
+}
+
+if (violations.length) {
+  console.error("Hardcoded design values found (use matcha-oat tokens):\n" + violations.join("\n"));
+  process.exit(1);
+}
+console.log(`OK — no raw design values in ${files.length} file(s).`);
